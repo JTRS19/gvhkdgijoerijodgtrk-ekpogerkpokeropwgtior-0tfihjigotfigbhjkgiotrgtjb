@@ -1,0 +1,11 @@
+ # take a input 
+a = input ("enter a input")
+#progarm to check break keyword
+for i in a: #iterate for loop
+  if(i == 'a'): #condition
+  #display result
+    print ("a is found")
+    break #break statement
+  else:
+  #display result
+    print("a not found")
